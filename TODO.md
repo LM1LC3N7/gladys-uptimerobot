@@ -175,3 +175,4 @@ up to date at the end of every milestone.
   later (no extra request). Badges `cloud` / `unreachable`.
 - `gladys_version >=5.1.0` (scene triggers), transports `["cloud"]`,
   categories `network`, `services`. Single container.
+- Official logo (rule of Louis 2026-12-05): forbidden. https://uptimerobot.com/terms/ section 6: use of the products "grants you no right or license to reproduce or otherwise use any UptimeRobot or third-party trademarks"; no brand kit linked. Owner read there: UptimeRobot s. r. o.

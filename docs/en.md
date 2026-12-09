@@ -133,3 +133,5 @@ off" can pause your monitors.
   category): 99.95 means 99.95 %.
 - The response time is published only when less than 2 hours old.
 - Status pages, maintenance windows and alert contacts are not followed.
+
+UptimeRobot and its logo are trademarks of UptimeRobot s. r. o. This integration is unofficial and is not affiliated with, endorsed or sponsored by UptimeRobot s. r. o.

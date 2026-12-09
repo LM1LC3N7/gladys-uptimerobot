@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for UptimeRobot (no logo: its terms grant no right to reproduce or use its trademarks)
+
 ## [0.1.3] - 2026-12-04
 
 ### Security

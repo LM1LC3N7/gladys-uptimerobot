@@ -47,3 +47,5 @@ limits. Only the documented behaviour is reproduced.
 The structure of the app, the handler wiring, the retry and pause policy and
 the scene triggers follow integrations of the same author, under the Apache
 License 2.0 of this repository.
+
+UptimeRobot and its logo are trademarks of UptimeRobot s. r. o. This integration is unofficial and is not affiliated with, endorsed or sponsored by UptimeRobot s. r. o.

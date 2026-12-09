@@ -147,3 +147,5 @@ moniteurs en pause.
 - Le temps de réponse n'est publié que s'il date de moins de 2 heures.
 - Les pages de statut, les fenêtres de maintenance et les contacts d'alerte ne
   sont pas suivis.
+
+UptimeRobot et son logo sont des marques d'UptimeRobot s. r. o. Cette intégration est non officielle, sans lien avec UptimeRobot s. r. o. ni approuvée par UptimeRobot s. r. o.

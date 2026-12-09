@@ -81,3 +81,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 ## License
 
 Apache-2.0.
+
+UptimeRobot and its logo are trademarks of UptimeRobot s. r. o. This integration is unofficial and is not affiliated with, endorsed or sponsored by UptimeRobot s. r. o.
